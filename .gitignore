@@ -1,0 +1,6 @@
+# Ignore data directory
+data/
+
+# Ignore log and temp files
+data/*
+!data/temp.log
