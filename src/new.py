@@ -1,0 +1,1 @@
+print("kolejny print z nowego pliku")
